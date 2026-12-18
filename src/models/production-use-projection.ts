@@ -5,8 +5,6 @@ export const ProductionUseProjection = {
   Detail: "detail",
   CipherEmissionSummary: "cipher-emission-summary",
   CipherProdVol: "cipher-prod-vol",
-  CipherEmissionSummary2: "CIPHER_EMISSION_SUMMARY",
-  CipherProdVol2: "CIPHER_PROD_VOL",
 } as const;
 export type ProductionUseProjection =
   | (typeof ProductionUseProjection)[keyof typeof ProductionUseProjection]

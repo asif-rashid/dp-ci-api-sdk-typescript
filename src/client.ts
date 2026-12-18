@@ -40,7 +40,6 @@ import { HazardOpera } from "./resources/hazard-opera.js";
 import { HazardSkinSensitization } from "./resources/hazard-skin-sensitization.js";
 import { HazardToxCast } from "./resources/hazard-tox-cast.js";
 import { PlatformApiKeys } from "./resources/platform-api-keys.js";
-import { PlatformUiConfig } from "./resources/platform-ui-config.js";
 import { buildServers, type Servers } from "./servers.js";
 
 /**
@@ -90,7 +89,6 @@ export class ChemicalInsightsApiClient {
   #exposureListPresence?: ExposureListPresence;
   #exposureProducts?: ExposureProducts;
   #exposureUseSummary?: ExposureUseSummary;
-  #platformUiConfig?: PlatformUiConfig;
   #platformApiKeys?: PlatformApiKeys;
 
   constructor(options: ClientOptions = {}) {
@@ -409,14 +407,6 @@ export class ChemicalInsightsApiClient {
    */
   get exposureUseSummary(): ExposureUseSummary {
     return (this.#exposureUseSummary ??= new ExposureUseSummary(this.#rawClient, this.#servers, this.#auth));
-  }
-
-  /**
-   * UI configuration used by the Navigator frontend: grid configuration, link specifications and
-   * help content.
-   */
-  get platformUiConfig(): PlatformUiConfig {
-    return (this.#platformUiConfig ??= new PlatformUiConfig(this.#rawClient, this.#servers));
   }
 
   /**

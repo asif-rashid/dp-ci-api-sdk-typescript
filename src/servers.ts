@@ -12,9 +12,9 @@ export type Servers = {
 
 const serverSchemas = {
   default: { baseUrl: s.of(s.defaulted(s.string(), "https://api.chemicalinsights.ul.org")) },
-  secondary: { baseUrl: s.of(s.defaulted(s.string(), "http://localhost:9300")) },
+  secondary: { baseUrl: s.of(s.defaulted(s.string(), "https://ulri-ci-api-stg-01.azurewebsites.net")) },
   tertiary: { baseUrl: s.of(s.defaulted(s.string(), "https://ulri-ci-api-dev-01.azurewebsites.net")) },
-  quaternary: { baseUrl: s.of(s.defaulted(s.string(), "https://ulri-ci-api-stg-01.azurewebsites.net")) },
+  quaternary: { baseUrl: s.of(s.defaulted(s.string(), "http://localhost:9300")) },
 };
 
 export function buildServers(options: ClientOptions): Servers {

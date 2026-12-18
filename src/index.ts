@@ -38,7 +38,6 @@ export { ExposureFunctionalUse } from "./resources/exposure-functional-use.js";
 export { ExposureListPresence } from "./resources/exposure-list-presence.js";
 export { ExposureProducts } from "./resources/exposure-products.js";
 export { ExposureUseSummary } from "./resources/exposure-use-summary.js";
-export { PlatformUiConfig } from "./resources/platform-ui-config.js";
 export { PlatformApiKeys } from "./resources/platform-api-keys.js";
 
 export { apiKeyRequestSchema, type ApiKeyRequest } from "./models/api-key-request.js";
@@ -593,21 +592,6 @@ export {
 } from "./models/functional-use-list-response.js";
 export { functionalUseResponseSchema, type FunctionalUseResponse } from "./models/functional-use-response.js";
 export {
-  gridColumnConfigRequestSchema,
-  type GridColumnConfigRequest,
-} from "./models/grid-column-config-request.js";
-export {
-  gridColumnConfigResponseSchema,
-  type GridColumnConfigResponse,
-} from "./models/grid-column-config-response.js";
-export {
-  gridColumnCreatedResponseSchema,
-  type GridColumnCreatedResponse,
-} from "./models/grid-column-created-response.js";
-export { gridConfigRequestSchema, type GridConfigRequest } from "./models/grid-config-request.js";
-export { gridConfigResponseSchema, type GridConfigResponse } from "./models/grid-config-response.js";
-export { helpContentResponseSchema, type HelpContentResponse } from "./models/help-content-response.js";
-export {
   htppCategoryBatchRequestSchema,
   type HtppCategoryBatchRequest,
 } from "./models/htpp-category-batch-request.js";
@@ -881,7 +865,6 @@ export {
   type IviveInVivoListResponse,
 } from "./models/ivive-in-vivo-list-response.js";
 export { iviveListResponseSchema, type IviveListResponse } from "./models/ivive-list-response.js";
-export { linkSpecResponseSchema, type LinkSpecResponse } from "./models/link-spec-response.js";
 export {
   listPresenceBatchRequestSchema,
   type ListPresenceBatchRequest,
